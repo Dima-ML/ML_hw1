@@ -1,0 +1,6 @@
+.venv/
+.venv-hw/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+*.html
